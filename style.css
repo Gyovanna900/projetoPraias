@@ -1,0 +1,15 @@
+body{
+    /*Definindo o tipo de fonte da página web*/
+    font-family:'Courier New', Courier, monospace;
+    /*Definindo a cor de fundo do site*/
+    background-color:rgb(243, 238, 238);
+}
+section{
+    background-color:rgb(194, 243, 232);
+    /*Distancia entre a borda da section e demais elementos externos*/
+    margin-left: 20px;
+    /*Distancia entre o conteudo da section e a borda da mesma section*/
+    padding: 20px;
+    /*Arredondamento das bordas da section*/
+    border-radius: 8px;
+}
